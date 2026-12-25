@@ -22,6 +22,7 @@
       tabs[j].classList.toggle('active', tabs[j].getAttribute('data-screen') === name);
     }
     document.querySelector('main').scrollTop = 0;
+    window.scrollTo(0, 0);
     console.log('SCREEN ' + name);
     if (name === 'summary') renderCompare();
   }

@@ -1,0 +1,31 @@
+name: proof
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: execute harness
+        run: bash job.sh
+      - name: commit shots
+        if: always()
+        run: |
+          git config user.email bot@users.noreply.github.com
+          git config user.name bot
+          rm -rf /tmp/keep && mkdir -p /tmp/keep && cp -a shots/. /tmp/keep/ 2>/dev/null || true
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main || true
+            git reset --hard origin/main || true
+            mkdir -p shots && cp -a /tmp/keep/. shots/ 2>/dev/null || true
+            git add -A shots || true
+            git commit -m "shots [skip ci]" || true
+            if git push origin HEAD:main; then echo "PUSHED $i"; break; fi
+            sleep $((i * 5))
+          done

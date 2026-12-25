@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تجربة التفاعل</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+<main>
+
+  <!-- ============ 1) الفكرة ============ -->
+  <section id="screen-idea" class="screen active">
+    <span class="badge">محاكاة تعليمية — شغالة على تليفونك لوحده</span>
+    <h1>إزاي مواقع التفاعل بتشتغل؟</h1>
+
+    <div class="notice">
+      دي تجربة تعليمية بتشتغل جوه التطبيق من غير نت. مفيش أي حساب حقيقي، ومفيش أي حاجة
+      بتتوصل بفيسبوك ولا بيوتيوب ولا بأي موقع تاني. الحسابات كلها وهمية، والأرقام كلها
+      محسوبة هنا على تليفونك.
+    </div>
+
+    <p>
+      الموقع اللي بيقولك «تفاعل مجاني» مش بيديك حاجة ببلاش. هو بياخد منك حاجة تانية:
+      حساباتك. بيشغّلها عند ناس تانية تعمل لهم لايكات، وكل شغلة بتعملها حساباتك بتجيبلك
+      نقطة، والنقط دي بتشتري بيها لايكات على منشورك.
+    </p>
+    <p>
+      يعني انت مش بتدفع فلوس. انت بتدفع حسابات. وكل ما الحسابات تشتغل أكتر، كل ما
+      فيسبوك يشوفها أسرع.
+    </p>
+
+    <div class="card">
+      <h3>اللي هتشوفه في التجربة</h3>
+      <ul>
+        <li>8 حسابات وهمية، و80 مهمة في الطابور.</li>
+        <li>سيرفر بياخد مهمة من الطابور ويديها لحساب، واحدة ورا التانية.</li>
+        <li>حد للعمليات في الدقيقة، وأي حساب يعدّيه بيتعلّم عليه.</li>
+        <li>الحساب اللي يتعلّم عليه كتير بيتقفل، والشغل بتاعه يوقف.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>وهنجربها مرتين</h3>
+      <ul>
+        <li><b>بيحترم الحدود:</b> بطيء، بس الحسابات بتعيش.</li>
+        <li><b>بيجري من غير حدود:</b> سريع، بس الحسابات بتموت.</li>
+      </ul>
+      <p class="dim" style="margin:8px 0 0">قارن الأرقام بنفسك في الآخر.</p>
+    </div>
+
+    <button class="btn" id="go-run">يلا نشوف</button>
+  </section>
+
+  <!-- ============ 2) التجربة ============ -->
+  <section id="screen-run" class="screen">
+    <h2>التجربة</h2>
+    <p class="dim" style="margin-top:-4px">اختار طريقة الشغل، وبعدين دوس شغّل.</p>
+
+    <div class="modes">
+      <button id="mode-safe" class="active">بيحترم الحدود</button>
+      <button id="mode-greedy">بيجري من غير حدود</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat likes"><div class="n" id="n-likes">0</div><div class="k">لايك على المنشور</div></div>
+      <div class="stat alive"><div class="n" id="n-alive">8</div><div class="k">حساب شغال</div></div>
+      <div class="stat queue"><div class="n" id="n-queue">80</div><div class="k">في الطابور</div></div>
+    </div>
+
+    <canvas id="chart"></canvas>
+    <div id="purge-note" class="purge-note" style="display:none"></div>
+
+    <div class="log" id="log"></div>
+
+    <div class="accts" id="accts"></div>
+
+    <div class="row2">
+      <button class="btn" id="run-btn">شغّل</button>
+      <button class="btn ghost" id="reset-btn">من الأول</button>
+    </div>
+
+    <p class="dim" style="font-size:12.5px;margin-top:8px">
+      الوقت جوه التجربة ماشي أسرع من الحقيقة، عشان تشوف في ثواني اللي بياخد دقايق.
+    </p>
+  </section>
+
+  <!-- ============ 3) الكود ============ -->
+  <section id="screen-code" class="screen">
+    <h2>الكود</h2>
+    <p>
+      ده الكود الحقيقي اللي شغّال في التجربة — منقول من الملف نفسه، مش مثال. قبل كل بلوك
+      في سطرين بالعربي: بيعمل إيه، وليه موجود.
+    </p>
+    <p class="dim">
+      ابدأ من فوق وانزل بالترتيب. لو حاجة مش واضحة، ده طبيعي — ارجع لتاب التجربة وشوفها
+      بتحصل قدامك، وبعدين ارجع اقرا.
+    </p>
+    <div id="code-blocks"></div>
+  </section>
+
+  <!-- ============ 4) الخلاصة ============ -->
+  <section id="screen-summary" class="screen">
+    <h2>الخلاصة</h2>
+    <p>
+      الأرقام اللي شوفتها مش بتروح لأن فيسبوك «ظالم». هي بتروح لأنها مبنية على حسابات،
+      والحسابات بتقع.
+    </p>
+    <div class="card">
+      <ul>
+        <li>كل لايك جاي من حساب، والحساب بياخد وقت ومجهود — ويقع في الآخر.</li>
+        <li>لما الحسابات تقع، الطابور يفضل واقف ومحدش بيكمّله.</li>
+        <li>فيسبوك بيشيل اللايكات اللي جاية من حسابات مشبوهة، فالرقم ينزل تاني.</li>
+        <li>وأصعب حاجة: الرقم مش بيرجع لناس، بيرجع لصفر.</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:18px">آخر تجربتين</h3>
+    <div id="compare"></div>
+
+    <h3 style="margin-top:20px">إيه اللي بيجيب ناس حقيقية؟</h3>
+    <p>ده نفس اللي بنعمله في بنك الدولار، وهو اللي بيفرق:</p>
+    <div class="card">
+      <ul>
+        <li>اللعبة نفسها تبقى حلوة — واحد يلعب ويحكي لصحابه من نفسه.</li>
+        <li>فيديو حقيقي من جوه اللعب، زي اللي بتنزله — بيجيب ناس تدوس وتلعب.</li>
+        <li>حاجة جديدة كل فترة: تحديث، مسابقة، حاجة تستنى.</li>
+        <li>الرقم اللي جاي من ناس حقيقية مش بيقف لما حساب يقفل.</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:20px">عايز تكمّل تتعلم؟</h3>
+    <p>
+      افتح تاب «الكود» واقرا بلوك واحد كل يوم. أول بلوك (الطابور) أسهل واحد، وآخر بلوك
+      (المسح) هو اللي بيفهمك ليه الأرقام بتروح.
+    </p>
+
+    <p class="foot">كل ده محاكاة على تليفونك. مفيش أي حاجة حقيقية، ومفيش أي حساب اتلمس.</p>
+  </section>
+
+</main>
+
+<nav id="tabs">
+  <button data-screen="idea" class="active">الفكرة</button>
+  <button data-screen="run">شغّل التجربة</button>
+  <button data-screen="code">الكود</button>
+  <button data-screen="summary">الخلاصة</button>
+</nav>
+</div>
+
+<script src="sim.js"></script>
+<script src="code-embed.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

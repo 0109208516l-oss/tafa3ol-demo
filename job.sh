@@ -67,13 +67,13 @@ launch() {
   adb shell am force-stop $PKG
   sleep 1
   adb shell am start -n $PKG/.MainActivity "$@" > /dev/null 2>&1
-  sleep "${WAIT:-3}"
+  sleep "${WAIT:-5}"
 }
 ui() { adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "shots/$1" > /dev/null 2>&1; }
 
 echo "=== screens"
-launch
-shot 01-idea
+WAIT=12 launch
+WAIT=5 shot 01-idea
 ui ui-01-idea.xml
 
 launch --es screen run

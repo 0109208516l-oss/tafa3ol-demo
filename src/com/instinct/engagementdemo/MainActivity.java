@@ -38,8 +38,10 @@ public class MainActivity extends Activity {
         s.setSupportZoom(false);
         s.setBuiltInZoomControls(false);
         s.setDisplayZoomControls(false);
-        s.setUseWideViewPort(false);
+        // لازم true عشان الويب فيو يحترم <meta viewport> ويستخدم عرض الشاشة
+        s.setUseWideViewPort(true);
         s.setLoadWithOverviewMode(false);
+        s.setTextZoom(100);
 
         web.setWebViewClient(new WebViewClient() {
             @Override

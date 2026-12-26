@@ -50,6 +50,11 @@ if [ "$ok" != 1 ]; then echo BOOTFAIL; tail -40 shots/emu.log; exit 1; fi
 adb root >> shots/boot.log 2>&1
 sleep 6
 adb shell wm size | tee -a shots/boot.log
+# نفس كثافة شاشته (1080x2400 @ 480dpi = 360x800 css) عشان الصور تبان زي اللي هيشوفه
+adb shell wm density 480 | tee -a shots/boot.log
+sleep 3
+adb shell wm size | tee -a shots/boot.log
+adb shell wm density | tee -a shots/boot.log
 adb shell settings put global window_animation_scale 0 > /dev/null 2>&1
 adb shell settings put global transition_animation_scale 0 > /dev/null 2>&1
 adb shell settings put global animator_duration_scale 0 > /dev/null 2>&1

@@ -1,56 +1,53 @@
-I/InputReader(  558): Device added: id=2, eventHubId=13, name='virtio_input_multi_touch_11', descriptor='e760666b71e579617395a5018f318365e9f44147',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=3, eventHubId=12, name='virtio_input_multi_touch_10', descriptor='03d5168c37d991df1726df002537cd6ccc5b68cb',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=4, eventHubId=11, name='virtio_input_multi_touch_9', descriptor='ac8abc2b3d95a68148a903fffc0a312b4dd19302',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=5, eventHubId=10, name='virtio_input_multi_touch_8', descriptor='df0ec362af5f2fec5a1bbb512f6e9556bd6b3fcf',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=6, eventHubId=9, name='virtio_input_multi_touch_7', descriptor='e1c836c7be888adb29ca6646292e486f96461e97',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=7, eventHubId=8, name='virtio_input_multi_touch_6', descriptor='0b49b597447c4c7be1d009f9a86bbed08b2e6b6d',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=8, eventHubId=7, name='virtio_input_multi_touch_5', descriptor='a009ac16f7539a9e4072c1f537120c35a8163d3b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=9, eventHubId=6, name='virtio_input_multi_touch_4', descriptor='3e50b6575df319e017bd447766007caeb20ef93b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=10, eventHubId=5, name='virtio_input_multi_touch_3', descriptor='d02b0eff93435c71d7fcb0c5db2c4e01c700002e',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=11, eventHubId=4, name='virtio_input_multi_touch_2', descriptor='929d4636b8e04f50240a26561429a6e91c9eff9e',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-I/InputReader(  558): Device added: id=12, eventHubId=3, name='virtio_input_multi_touch_1', descriptor='43db9dd6fa61939c1b516cd9522f0fe93926a00b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
-D/IntentBroadcaster( 1063): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED NOT_READY for phoneId 0
-D/IntentBroadcaster( 1063): Rebroadcasting intent android.intent.action.SIM_STATE_CHANGED NOT_READY for slotId 0
-D/IntentBroadcaster( 1063): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED READY for phoneId 0
-D/CarrierConfigLoader( 1063): EVENT_DO_FETCH_DEFAULT_FOR_NO_SIM_CONFIG phoneId: 0
-D/CarrierConfigLoader( 1063): EVENT_CONNECTED_TO_DEFAULT_FOR_NO_SIM_CONFIG phoneId: 0
-D/CarrierConfigLoader( 1063): EVENT_FETCH_DEFAULT_FOR_NO_SIM_CONFIG_DONE phoneId: 0
-D/IntentBroadcaster( 1063): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED LOADED for phoneId 0
-I/constellation( 1439): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
-I/ProximityAuth( 1180): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-I/ProximityAuth( 1180): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-I/ProximityAuth( 1180): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-I/constellation( 1439): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
-I/ProximityAuth( 1180): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-I/constellation( 1439): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
-I/constellation( 1439): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+I/InputReader(  548): Device added: id=2, eventHubId=13, name='virtio_input_multi_touch_11', descriptor='e760666b71e579617395a5018f318365e9f44147',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=3, eventHubId=12, name='virtio_input_multi_touch_10', descriptor='03d5168c37d991df1726df002537cd6ccc5b68cb',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=4, eventHubId=11, name='virtio_input_multi_touch_9', descriptor='ac8abc2b3d95a68148a903fffc0a312b4dd19302',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=5, eventHubId=10, name='virtio_input_multi_touch_8', descriptor='df0ec362af5f2fec5a1bbb512f6e9556bd6b3fcf',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=6, eventHubId=9, name='virtio_input_multi_touch_7', descriptor='e1c836c7be888adb29ca6646292e486f96461e97',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=7, eventHubId=8, name='virtio_input_multi_touch_6', descriptor='0b49b597447c4c7be1d009f9a86bbed08b2e6b6d',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=8, eventHubId=7, name='virtio_input_multi_touch_5', descriptor='a009ac16f7539a9e4072c1f537120c35a8163d3b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=9, eventHubId=6, name='virtio_input_multi_touch_4', descriptor='3e50b6575df319e017bd447766007caeb20ef93b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=10, eventHubId=5, name='virtio_input_multi_touch_3', descriptor='d02b0eff93435c71d7fcb0c5db2c4e01c700002e',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=11, eventHubId=4, name='virtio_input_multi_touch_2', descriptor='929d4636b8e04f50240a26561429a6e91c9eff9e',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+I/InputReader(  548): Device added: id=12, eventHubId=3, name='virtio_input_multi_touch_1', descriptor='43db9dd6fa61939c1b516cd9522f0fe93926a00b',sources=KEYBOARD | TOUCHSCREEN | STYLUS
+D/IntentBroadcaster( 1075): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED NOT_READY for phoneId 0
+D/IntentBroadcaster( 1075): Rebroadcasting intent android.intent.action.SIM_STATE_CHANGED NOT_READY for slotId 0
+D/IntentBroadcaster( 1075): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED READY for phoneId 0
+D/CarrierConfigLoader( 1075): EVENT_DO_FETCH_DEFAULT_FOR_NO_SIM_CONFIG phoneId: 0
+D/CarrierConfigLoader( 1075): EVENT_CONNECTED_TO_DEFAULT_FOR_NO_SIM_CONFIG phoneId: 0
+D/CarrierConfigLoader( 1075): EVENT_FETCH_DEFAULT_FOR_NO_SIM_CONFIG_DONE phoneId: 0
+D/IntentBroadcaster( 1075): Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED LOADED for phoneId 0
+I/constellation( 1543): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+I/ProximityAuth( 1199): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+I/constellation( 1543): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+I/ProximityAuth( 1199): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+I/ProximityAuth( 1199): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+I/ProximityAuth( 1199): [SimStateChangedIntentOperation] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+I/constellation( 1543): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+I/constellation( 1543): [sim_state_checker] Handling intent Intent { act=android.intent.action.SIM_STATE_CHANGED flg=0x15000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
 [INFO:CONSOLE(26)] "SCREEN run", source: file:///android_asset/ui.js (26)
 [INFO:CONSOLE(26)] "SCREEN code", source: file:///android_asset/ui.js (26)
-I/BugleRcsEngine( 3692): Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:0,last3:], availability = RcsAvailability{mAvailability=DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)} [CONTEXT log_prefix="RcsProvisioningManager" thread_id=59 ]
-I/BugleTransport( 3692): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
-I/BugleTransport( 3692): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
-I/CarrierServices( 3913): Broadcasting provisioning intent rcs.intent.action.rcsSimSwap to Bugle with extras redacted-pii:[chars:86] from source SIM_STATE_TRACKER [CONTEXT log_prefix="EngineBroadcaster" thread_id=58 ]
-I/BugleRcsProvisioning( 3692): RcsProvisioningTrigger: updateRcsAvailabilityForProvisioningId : rcsProvisioningId = redacted-pii:sim_id[chars:35,last3:97)] hint = SIM_SWAP, logTriggerEvent = true 
-I/RcsAvailabilityUpdaterL( 3692): updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 1, newAvailability: 9, hint: SIM_SWAP
-I/BugleRcsEngine( 3692): Cancel All Provisioning work operation result is: SUCCESS, trigger is SIM_SWAP [CONTEXT thread_id=52 ]
-I/CarrierServices( 3913): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) } [CONTEXT log_prefix="(Sim)" thread_id=58 ]
-I/BugleRcsEngine( 3913): process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" thread_id=51 ]
-W/BugleRcsEngine( 3913): Ignoring start action: com.google.android.ims.SIM_LOADED [CONTEXT log_prefix="JibeService" thread_id=58 ]
+I/BugleRcsEngine( 3729): Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:0,last3:], availability = RcsAvailability{mAvailability=DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)} [CONTEXT log_prefix="RcsProvisioningManager" thread_id=54 ]
+I/BugleTransport( 3729): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+I/BugleTransport( 3729): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+I/CarrierServices( 3959): Broadcasting provisioning intent rcs.intent.action.rcsSimSwap to Bugle with extras redacted-pii:[chars:86] from source SIM_STATE_TRACKER [CONTEXT log_prefix="EngineBroadcaster" thread_id=53 ]
+I/CarrierServices( 3959): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) } [CONTEXT log_prefix="(Sim)" thread_id=53 ]
+I/BugleRcsProvisioning( 3729): RcsProvisioningTrigger: updateRcsAvailabilityForProvisioningId : rcsProvisioningId = redacted-pii:sim_id[chars:35,last3:97)] hint = SIM_SWAP, logTriggerEvent = true 
+I/RcsAvailabilityUpdaterL( 3729): updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 1, newAvailability: 9, hint: SIM_SWAP
+I/BugleRcsEngine( 3959): process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" thread_id=55 ]
+W/BugleRcsEngine( 3959): Ignoring start action: com.google.android.ims.SIM_LOADED [CONTEXT log_prefix="JibeService" thread_id=53 ]
+I/BugleRcsEngine( 3729): Cancel All Provisioning work operation result is: SUCCESS, trigger is SIM_SWAP [CONTEXT thread_id=49 ]
 [INFO:CONSOLE(26)] "SCREEN summary", source: file:///android_asset/ui.js (26)
-I/BugleTransport( 3692): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+I/BugleRcsEngine( 3729): process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" thread_id=47 ]
+I/BugleRcsEngine( 3729): Broadcasting provisioning intent rcs.intent.action.rcsSimSwap to Bugle with extras redacted-pii:[chars:86] from source SIM_STATE_TRACKER [CONTEXT log_prefix="EngineBroadcaster" thread_id=92 ]
+I/BugleRcsProvisioning( 3729): RcsProvisioningTrigger: updateRcsAvailabilityForProvisioningId : rcsProvisioningId = redacted-pii:sim_id[chars:35,last3:97)] hint = SIM_SWAP, logTriggerEvent = true 
+I/RcsAvailabilityUpdaterL( 3729): updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 9, newAvailability: 9, hint: SIM_SWAP
+I/BugleRcsEngine( 3729): Cancel All Provisioning work operation result is: SUCCESS, trigger is SIM_SWAP [CONTEXT thread_id=63 ]
+I/BugleRcsEngine( 3729): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) } [CONTEXT log_prefix="(Sim)" thread_id=92 ]
+I/Bugle   ( 3729): SimChangeReceiver: action: com.google.android.ims.SIM_LOADED
+I/BugleSimStateTracker( 3729): Broadcasting SIM_LOADED event for newly loaded SIMs: [(redacted-pii:sim_id[chars:20,last3:897], 68ec9e61-e8fe-432d-9d40-da0f609451fc)]
 [INFO:CONSOLE(26)] "SCREEN run", source: file:///android_asset/ui.js (26)
-I/BugleTransport( 3692): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
 [INFO:CONSOLE(75)] "SIM_END mode=greedy peak=64 likes=64 locked=8 queue=16 ticks=22", source: file:///android_asset/ui.js (75)
-I/BugleTransport( 3692): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
-I/BugleRcsEngine( 3692): process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" thread_id=47 ]
-I/BugleRcsEngine( 3692): Broadcasting provisioning intent rcs.intent.action.rcsSimSwap to Bugle with extras redacted-pii:[chars:86] from source SIM_STATE_TRACKER [CONTEXT log_prefix="EngineBroadcaster" thread_id=96 ]
-I/BugleRcsProvisioning( 3692): RcsProvisioningTrigger: updateRcsAvailabilityForProvisioningId : rcsProvisioningId = redacted-pii:sim_id[chars:35,last3:97)] hint = SIM_SWAP, logTriggerEvent = true 
-I/RcsAvailabilityUpdaterL( 3692): updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 9, newAvailability: 9, hint: SIM_SWAP
-I/BugleRcsEngine( 3692): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) } [CONTEXT log_prefix="(Sim)" thread_id=96 ]
-I/Bugle   ( 3692): SimChangeReceiver: action: com.google.android.ims.SIM_LOADED
-I/BugleRcsEngine( 3692): Cancel All Provisioning work operation result is: SUCCESS, trigger is SIM_SWAP [CONTEXT thread_id=52 ]
 [INFO:CONSOLE(82)] "SIM_PURGE mode=greedy removed=64 likes=0", source: file:///android_asset/ui.js (82)
-I/BugleSimStateTracker( 3692): Broadcasting SIM_LOADED event for newly loaded SIMs: [(redacted-pii:sim_id[chars:20,last3:897], 7ada4b34-7864-425e-bd2d-6648c34c0852)]
 [INFO:CONSOLE(26)] "SCREEN run", source: file:///android_asset/ui.js (26)
 [INFO:CONSOLE(75)] "SIM_END mode=safe peak=80 likes=80 locked=0 queue=0 ticks=91", source: file:///android_asset/ui.js (75)
 [INFO:CONSOLE(82)] "SIM_PURGE mode=safe removed=0 likes=80", source: file:///android_asset/ui.js (82)

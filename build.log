@@ -61,8 +61,8 @@ to this project's gradle.properties.
 > Task :preBuild UP-TO-DATE
 > Task :preDebugBuild UP-TO-DATE
 > Task :mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :generateDebugResValues
 > Task :javaPreCompileDebug
+> Task :generateDebugResValues
 > Task :checkDebugAarMetadata
 > Task :mapDebugSourceSetPaths
 > Task :generateDebugResources
@@ -74,18 +74,18 @@ to this project's gradle.properties.
 > Task :processDebugMainManifest
 > Task :processDebugManifest
 > Task :mergeDebugShaders
-> Task :processDebugManifestForPackage
 > Task :compileDebugShaders NO-SOURCE
+> Task :processDebugManifestForPackage
 > Task :generateDebugAssets UP-TO-DATE
 > Task :mergeDebugAssets
 > Task :desugarDebugFileDependencies
-> Task :processDebugJavaRes NO-SOURCE
 > Task :compressDebugAssets
-> Task :mergeDebugStartupProfile
+> Task :processDebugJavaRes NO-SOURCE
 > Task :checkDebugDuplicateClasses
-> Task :mergeDebugJniLibFolders
+> Task :mergeDebugStartupProfile
 > Task :mergeExtDexDebug
 > Task :mergeLibDexDebug
+> Task :mergeDebugJniLibFolders
 > Task :mergeDebugNativeLibs NO-SOURCE
 > Task :stripDebugDebugSymbols NO-SOURCE
 > Task :mergeDebugJavaResource
@@ -105,9 +105,9 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :createDebugApkListingFileRedirect
 > Task :assembleDebug
 
-BUILD SUCCESSFUL in 21s
+BUILD SUCCESSFUL in 26s
 33 actionable tasks: 33 executed
 + ls -l build/outputs/apk/debug/
 total 36
--rw-r--r-- 1 runner runner 30733 Dec 26 00:00 engagement-demo-debug.apk
--rw-r--r-- 1 runner runner   421 Dec 26 00:00 output-metadata.json
+-rw-r--r-- 1 runner runner 30733 Dec 26 00:08 engagement-demo-debug.apk
+-rw-r--r-- 1 runner runner   421 Dec 26 00:08 output-metadata.json
